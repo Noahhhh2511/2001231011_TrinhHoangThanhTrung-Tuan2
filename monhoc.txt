@@ -1,0 +1,5 @@
+LT#MH01#Lap trinh Dart#3#8#9
+TH#MH02#Lap trinh C#4#7#8#9
+DA#MH03#Do an CNTT#5#9#8
+LT#MH04#Co so du lieu#3#6#7
+TH#MH05#Mang may tinh#4#8#7#6
